@@ -1,0 +1,12 @@
+POST http://localhost:8080/draws
+
+POST http://localhost:8080/tickets
+Content-Type: application/json
+{
+    "draw_id": 1,
+    "numbers": [1,7,12,23,36]
+}
+
+POST http://localhost:8080/1/close
+
+GET http://localhost:8080/1/results
